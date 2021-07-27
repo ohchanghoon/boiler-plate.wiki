@@ -6,10 +6,11 @@
 
 ### 회원가입API
 * Request
-URL :/api/users/register
-Method : POST
-Content-type : application/json;
-```{
+URL :/api/users/register <br>
+Method : POST <br>
+Content-type : application/json; <br>
+```
+{
    name: String,
    email: String,
    password: String
