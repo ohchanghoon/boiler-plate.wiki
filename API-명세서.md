@@ -1,11 +1,11 @@
 ### 📍바로가기
 
-* <a href="#-register>회원가입</a>
+* <a href="#-register>회원가입API</a>
 * 로그인
 * 로그아웃
 
 
-회원가입API
+### 회원가입API
 > 성공 , 실패
 
 ***
