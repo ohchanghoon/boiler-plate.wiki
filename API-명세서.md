@@ -17,6 +17,17 @@ Content-type : application/json; <br>
    password: String
 }
 ```
+* 예시
+```javascript
+{
+   name: "changhoon",
+   email: "och@gmail.com",
+   password: "1234567"
+}
+```
+
+* Response <br>
+status
 
 > 성공 , 실패
 
