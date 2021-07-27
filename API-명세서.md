@@ -1,4 +1,4 @@
-### 📍바로가기
+``### 📍바로가기
 
 * <a href="#-회원가입API">회원가입API</a>
 * <a href="#-로그인API">로그인API</a>
@@ -9,12 +9,12 @@
 URL :/api/users/register
 Method : POST
 Content-type : application/json;
-`{
+```{
    name: String,
    email: String,
    password: String
 }
-`
+```
 
 > 성공 , 실패
 
