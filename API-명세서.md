@@ -11,11 +11,11 @@ URL : /api/users/register <br>
 Method : POST <br>
 Content-type : application/json; <br>
 ```
-{
+`{
    name: String,
    email: String,
    password: String
-}
+}`
 ```
 
 > 성공 , 실패
