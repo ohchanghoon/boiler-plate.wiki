@@ -27,6 +27,7 @@ Content-type : application/json; <br>
 ```
 
 * Response <br>
+
 status
 
 > 성공 , 실패
