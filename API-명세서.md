@@ -7,7 +7,7 @@
 ### 회원가입API
 * Request <br>
 
-URL :/api/users/register <br>
+URL : /api/users/register <br>
 Method : POST <br>
 Content-type : application/json; <br>
 ```
